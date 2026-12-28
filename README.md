@@ -8,7 +8,7 @@
 
   I'm a student at **Rutgers University–New Brunswick**, class of 2028, studying computer science and math. I build backends and AI products.
 
-  - Software Engineer Intern at **Atlantic Spine Center**, building an AI document extraction pipeline
+  - Software Engineer Intern at **Atlantic Spine Center**, building an AI document pipeline
   - Building **forktheory**, a restaurant rating platform
   - Software Engineer at **Sapling**, an AI study app
   - Connect with me on [LinkedIn](https://www.linkedin.com/in/kenny-s-ma)
