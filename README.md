@@ -35,7 +35,7 @@ A restaurant rating platform built from 12+ years of Reddit comments across 7 ci
 
 **Tech Stack:** `Python` `FastAPI` `PostgreSQL` `pgvector` `Claude API` `TypeScript` `React` `MapLibre`
 
-**Live:** [forktheory.up.railway.app](https://forktheory.app/) | **GitHub:** [View Project](https://github.com/kennyma8030-code/forktheory)
+**Live:** [forktheory.app](https://forktheory.app/) | **GitHub:** [View Project](https://github.com/kennyma8030-code/forktheory)
 
 ### In This Town | **BostonHacks 2026 Winner, Spark! Hack Our Space Track**
 An app that pairs MBTA riders on the same train by car distance and shared interests, then has them meet at a kiosk and play short two-player games. Runs on phones, Meta Ray-Ban Display glasses, and a Raspberry Pi kiosk.
