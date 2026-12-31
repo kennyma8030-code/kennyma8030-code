@@ -9,14 +9,14 @@
 I'm a student at **Rutgers University–New Brunswick**, class of 2028, studying computer science and math. I build backends and AI products.
 
 - Software Engineer Intern at **Atlantic Spine Center**, building an AI document pipeline
-- Building **[forktheory](https://forktheory.up.railway.app/)**, a restaurant rating platform
+- Building **[forktheory](https://forktheory.app/)**, a restaurant rating platform
 - Software Engineer at **[Sapling](https://saplinglearn.com/)**, an AI study app
 - Connect with me on [LinkedIn](https://www.linkedin.com/in/kenny-s-ma)
 
 ## Current Focus
 
 - Building AI tools at Atlantic Spine Center
-- Working on **[forktheory](https://forktheory.up.railway.app/)**
+- Working on **[forktheory](https://forktheory.app/)**
 - Working on **[Sapling](https://saplinglearn.com/)**, now in beta
 - Interested in backend and AI engineering
 
@@ -35,7 +35,7 @@ A restaurant rating platform built from 12+ years of Reddit comments across 7 ci
 
 **Tech Stack:** `Python` `FastAPI` `PostgreSQL` `pgvector` `Claude API` `TypeScript` `React` `MapLibre`
 
-**Live:** [forktheory.up.railway.app](https://forktheory.up.railway.app/) | **GitHub:** [View Project](https://github.com/kennyma8030-code/forktheory)
+**Live:** [forktheory.up.railway.app](https://forktheory.app/) | **GitHub:** [View Project](https://github.com/kennyma8030-code/forktheory)
 
 ### In This Town | **BostonHacks 2026 Winner, Spark! Hack Our Space Track**
 An app that pairs MBTA riders on the same train by car distance and shared interests, then has them meet at a kiosk and play short two-player games. Runs on phones, Meta Ray-Ban Display glasses, and a Raspberry Pi kiosk.
